@@ -46,5 +46,5 @@ This project focuses on the implementation of a Particle Filter (PF) to estimate
 An additional file named "ParticleFilter_Experiments" has been included in this which shows our research and experimentations that helped us in our learning process to understand the final particle filter implementation. 
 
 ## Authors
-Rohan Sanjay Patil (k70875)
 Vidya Padmanabha (k70818)
+Rohan Sanjay Patil (k70875)
